@@ -1,6 +1,6 @@
 {
   "name": "inxys",
-  "version": "3.1.16",
+  "version": "3.1.17",
   "description": "inXys: The Information Exchange",
   "main": "js/index.js",
   "type": "module",
@@ -41,12 +41,12 @@
   "homepage": "https://github.com/VarynInc/inxys#readme",
   "devDependencies": {
     "async": "^3.2.6",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "chalk": "^6.0.1",
     "cheerio": "^1.2.0",
-    "eslint": "^10.13.0",
+    "eslint": "^10.16.0",
     "fs-extra": "^11.4.1",
-    "glob": "^14.0.6",
+    "glob": "^15.0.3",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "jest-fixed-jsdom": "^0.0.11",
@@ -54,9 +54,9 @@
     "os": "^0.1.2",
     "path": "^0.12.7",
     "pretty-bytes": "^7.2.0",
-    "rsync": "^0.6.1",
+    "rsync": "^0.7.0",
     "shelljs": "^0.10.0",
-    "terser": "^5.51.3",
-    "yargs": "^18.2.0"
+    "terser": "^5.51.4",
+    "yargs": "^18.2.1"
   }
 }
