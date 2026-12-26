@@ -20,6 +20,10 @@ const configuration = {
             destination: "./services/EnginesisErrors.php"
         },
         {
+            source: "EnginesisSDK/enginesis-php/source/LogMessage.php",
+            destination: "./services/LogMessage.php"
+        },
+        {
             source: "EnginesisSDK/enginesis-php/source/common.php",
             destination: "./services/common.php"
         },
